@@ -71,7 +71,7 @@ Folio 由独立开发者构建，**没有使用 Apple Developer ID 做公证**�
 
 ```text
 SHA-256 (Folio-1.0.0-macOS-universal.zip):
-706e0c9a055c427787ec0f74d1ff432f4ccb4314ce2b9783f958fe9665762a30
+97bc5b9004f7c38781a7e313f5ebd58e07e94cc5c6c14f6a2e4636fce7c274cb
 ```
 
 可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.0.0-macOS-universal.zip`
@@ -165,6 +165,8 @@ SHA-256 (Folio-1.0.0-macOS-universal.zip):
 ### 八、自动强制更新
 
 - **启动时检查 + 每 30 分钟复查**：自动请求 GitHub 仓库的最新 Release（公开只读接口）
+- **设置 → 关于 →「检测更新」**：可随时手动检查；已是最新时提示「已是最新版本」，发现新版本时同样进入强制更新流程
+- 「关于」页显示 Folio 品牌 LOGO、当前版本与最低系统要求
 - 一旦作者发布了更高的版本号，应用会弹出**不可跳过的强制更新提示**（模态弹窗，旧版本无法继续操作）：
   - 「下载并更新」→ 在浏览器打开新版安装包下载，随后旧版本自动退出
   - 「退出 Folio」→ 直接退出应用
@@ -212,7 +214,7 @@ Folio 需要读取桌面、文稿、下载、照片/视频等受保护目录，�
 <details>
 <summary><b>如何更新到新版本？</b></summary>
 
-启动 Folio 时会自动检查 GitHub 最新 Release（之后每 30 分钟复查）。发现新版本会弹出强制更新提示：点「下载并更新」→ 浏览器下载 `Folio-x.y.z-macOS-universal.zip` → 解压后把 `Folio.app` 拖入「应用程序」覆盖旧版本 → 重新打开。更新前旧版本会退出或不能继续使用；离线时检查会静默跳过。
+启动 Folio 时会自动检查 GitHub 最新 Release（之后每 30 分钟复查）；也可以在 **设置 → 关于 →「检测更新」** 手动检查。发现新版本会弹出强制更新提示：点「下载并更新」→ 浏览器下载 `Folio-x.y.z-macOS-universal.zip` → 解压后把 `Folio.app` 拖入「应用程序」覆盖旧版本 → 重新打开。更新前旧版本会退出或不能继续使用；离线时检查会静默跳过。
 </details>
 
 <details>
