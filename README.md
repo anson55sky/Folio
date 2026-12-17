@@ -9,9 +9,9 @@
 ![Version](https://img.shields.io/badge/version-v1.0.0-4D6BFE)
 ![License](https://img.shields.io/badge/license-Closed--source%20%C2%B7%20No%20source-B32424)
 
-### [⬇ 下载 Folio v1.0.0 · macOS 通用版](https://github.com/anson55sky/folio/releases/latest)
+### [⬇ 下载 Folio v1.0.0 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
 
-[发布与更新日志](https://github.com/anson55sky/folio/releases) · [问题反馈](https://github.com/anson55sky/folio/issues)
+[发布与更新日志](https://github.com/anson55sky/Folio/releases) · [问题反馈](https://github.com/anson55sky/Folio/issues)
 
 </div>
 
@@ -46,7 +46,7 @@ Folio 是一款面向 macOS 的本地文件管理与 AI 工作台。它以 Finde
 
 ### 安装步骤
 
-1. 前往 [Releases](https://github.com/anson55sky/folio/releases/latest)，下载 **`Folio-1.0.0-macOS-universal.zip`**
+1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.0.0-macOS-universal.zip`**
 2. 解压得到 `Folio.app`，拖入 **应用程序（Applications）** 文件夹
 3. 首次启动请右键 `Folio.app` → **打开**（详见下方说明）
 4. 首次打开后按引导开启 **完全磁盘访问权限**（`系统设置 → 隐私与安全性 → 完全磁盘访问`，勾选 Folio）
