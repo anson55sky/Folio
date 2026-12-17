@@ -18,6 +18,10 @@
 > **本仓库是 Folio 的发布与介绍页，不包含源代码，也不以任何开源许可证发布。**
 > 下载包为已编译的 macOS 应用程序（Universal：Apple 芯片 + Intel）。
 
+<p align="center">
+  <img src="assets/preview.jpg" alt="Folio 主界面：图标视图、文件夹卡片、图片与文档缩略图" width="860">
+</p>
+
 ---
 
 ## Folio 是什么？
