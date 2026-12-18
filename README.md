@@ -6,10 +6,10 @@
 
 ![Platform](https://img.shields.io/badge/platform-macOS%2015%2B-111111?logo=apple&logoColor=white)
 ![Universal](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-2F8A5B)
-![Version](https://img.shields.io/badge/version-v1.0.0-4D6BFE)
+![Version](https://img.shields.io/badge/version-v1.6.0-4D6BFE)
 ![License](https://img.shields.io/badge/license-Closed--source%20%C2%B7%20No%20source-B32424)
 
-### [⬇ 下载 Folio v1.0.0 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
+### [⬇ 下载 Folio v1.6.0 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
 
 [发布与更新日志](https://github.com/anson55sky/Folio/releases) · [问题反馈](https://github.com/anson55sky/Folio/issues)
 
@@ -50,7 +50,7 @@ Folio 是一款面向 macOS 的本地文件管理与 AI 工作台。它以 Finde
 
 ### 安装步骤
 
-1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.0.0-macOS-universal.zip`**
+1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.6.0-macOS-universal.zip`**
 2. 解压得到 `Folio.app`，拖入 **应用程序（Applications）** 文件夹
 3. 首次启动请右键 `Folio.app` → **打开**（详见下方说明）
 4. 首次打开后按引导开启 **完全磁盘访问权限**（`系统设置 → 隐私与安全性 → 完全磁盘访问`，勾选 Folio）
@@ -70,11 +70,11 @@ Folio 由独立开发者构建，**没有使用 Apple Developer ID 做公证**�
 ### 校验下载文件
 
 ```text
-SHA-256 (Folio-1.0.0-macOS-universal.zip):
-97bc5b9004f7c38781a7e313f5ebd58e07e94cc5c6c14f6a2e4636fce7c274cb
+SHA-256 (Folio-1.6.0-macOS-universal.zip):
+13fd53afa062f2c7900e49984c242ddd858c1f17e6986b0ff7a38ea9a8c0188b
 ```
 
-可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.0.0-macOS-universal.zip`
+可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.6.0-macOS-universal.zip`
 
 ---
 
@@ -226,6 +226,19 @@ Folio 是闭源软件，本仓库仅用于发布版本、提供下载与介绍�
 ---
 
 ## 版本说明
+
+### v1.6.0（2026-12-18）
+
+本次更新聚焦「扩展生态 + 项目工作流 + 交互打磨」：
+
+- **扩展能力市场**：官方扩展一键安装 / 删除 / 开关，SHA-256 校验 + 能力白名单；「✦ AI 生成扩展」自然语言生成脚本并安装；内置媒体元数据、Git 状态、代码结构三项只读能力
+- **项目工作流**：目录项目记忆、自动归档规则、AI 内容分类映射表
+- **本土化场景**：微信附件 / 网盘下载 / 应用数据目录只读浏览与清理
+- **照片页**：网格 / 瀑布流 / 列表 / 访达四种视图，扫描缓存 + 手动刷新
+- **分类浏览**：15 类统计与列表同源、`.app` 计入应用、紧凑卡片
+- **交互打磨**：卡片高光回弹、Z 轴打开文件夹、启动封面动画、扫描进度条、语音说完即发与连续语音、全局主题一致、弹窗可拖动缩放
+- **稳定性**：解决多窗口白屏闪现、右键菜单被标签遮挡、缓存重复扫描、bridge 内存泄漏；xlsx 按需加载、忙等改休眠，降低 CPU / 内存占用
+- 修复此前版本中扫描超时、分类数量不一致、PNG 封面缺失、扩展安装失败等问题
 
 ### v1.0.0（2026-12-17）
 
