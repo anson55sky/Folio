@@ -71,7 +71,7 @@ Folio 由独立开发者构建，**没有使用 Apple Developer ID 做公证**�
 
 ```text
 SHA-256 (Folio-1.8.0-macOS-universal.zip):
-d253bdd3ef9f17be6df5aacdcbbfa5856b8bdf111d8ba06c279952af76d7178e
+96a1f22e2208e931e05ebb88fd7c2a9e3152b15cf3fd61295462ee25eaf33f5e
 ```
 
 可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.8.0-macOS-universal.zip`
