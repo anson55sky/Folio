@@ -6,10 +6,10 @@
 
 ![Platform](https://img.shields.io/badge/platform-macOS%2015%2B-111111?logo=apple&logoColor=white)
 ![Universal](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-2F8A5B)
-![Version](https://img.shields.io/badge/version-v1.7.0-4D6BFE)
+![Version](https://img.shields.io/badge/version-v1.8.0-4D6BFE)
 ![License](https://img.shields.io/badge/license-Closed--source%20%C2%B7%20No%20source-B32424)
 
-### [⬇ 下载 Folio v1.7.0 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
+### [⬇ 下载 Folio v1.8.0 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
 
 [发布与更新日志](https://github.com/anson55sky/Folio/releases) · [问题反馈](https://github.com/anson55sky/Folio/issues)
 
@@ -50,7 +50,7 @@ Folio 是一款面向 macOS 的本地文件管理与 AI 工作台。它以 Finde
 
 ### 安装步骤
 
-1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.7.0-macOS-universal.zip`**
+1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.8.0-macOS-universal.zip`**
 2. 解压得到 `Folio.app`，拖入 **应用程序（Applications）** 文件夹
 3. 首次启动请右键 `Folio.app` → **打开**（详见下方说明）
 4. 首次打开后按引导开启 **完全磁盘访问权限**（`系统设置 → 隐私与安全性 → 完全磁盘访问`，勾选 Folio）
@@ -70,11 +70,11 @@ Folio 由独立开发者构建，**没有使用 Apple Developer ID 做公证**�
 ### 校验下载文件
 
 ```text
-SHA-256 (Folio-1.7.0-macOS-universal.zip):
-30a21d341d0960daf67e15999f494d57fd196cc173980366433974312a21e2ff
+SHA-256 (Folio-1.8.0-macOS-universal.zip):
+d253bdd3ef9f17be6df5aacdcbbfa5856b8bdf111d8ba06c279952af76d7178e
 ```
 
-可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.7.0-macOS-universal.zip`
+可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.8.0-macOS-universal.zip`
 
 ---
 
@@ -251,6 +251,27 @@ Folio 是闭源软件，本仓库仅用于发布版本、提供下载与介绍�
 ---
 
 ## 版本说明
+
+### v1.8.0（2026-12-30）
+
+v1.7.0 之后的交互与视图体验升级，聚焦「Finder 式多选操作、原生标签栏与全视图一致性」：
+
+**原生标签栏与窗口体验**
+- 标签栏常驻显示，像浏览器一样即使只剩一个标签也保留标签栏与「+」新建按钮；启动封面播放期间不显示标签栏，进入主界面后再呈现
+- Folio AI 面板随标签栏安全区自动下移，并同步光晕位置，与顶栏保持清晰间距
+- 右键菜单限高并可滚动，长菜单完整可达；AI 头部界面更简洁
+
+**Finder 式多选与批量操作**
+- 全视图支持 ⌘ / Shift 点选累加与取消，状态栏实时显示已选数量
+- ⌘ + 双击已选文件夹：一次全部以标签页打开；Option + 双击已选文件夹：一次全部以独立窗口打开
+- 多选拖拽遵循原生 Finder 规则：已选集合内的文件夹不作为放置目标，只能拖入未选文件夹，避免误拖入自身
+- 列表 / 画廊 / 瀑布流支持鼠标框选；列表行内拖动直接拖动该项目，行外空白区域拖动进入框选
+
+**全视图一致性与封面**
+- 列表模式列宽可拖动调节并自动记忆，名称列默认紧凑；图标、访达、画廊、瀑布流、列表、树状图统一清晰选中态与框选高亮
+- 列表与树状图对图片、视频显示真实缩略图封面，保留系统图标占位与兜底
+- 瀑布流改用多栏布局，选中描边与鼠标移动时画面稳定
+- CLIP 语义索引完成后，照片页顶部「语义」入口即时显示
 
 ### v1.7.0（2026-12-29）
 
