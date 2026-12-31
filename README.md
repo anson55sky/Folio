@@ -6,10 +6,10 @@
 
 ![Platform](https://img.shields.io/badge/platform-macOS%2015%2B-111111?logo=apple&logoColor=white)
 ![Universal](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-2F8A5B)
-![Version](https://img.shields.io/badge/version-v1.9.0-4D6BFE)
+![Version](https://img.shields.io/badge/version-v1.9.1-4D6BFE)
 ![License](https://img.shields.io/badge/license-Closed--source%20%C2%B7%20No%20source-B32424)
 
-### [⬇ 下载 Folio v1.9.0 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
+### [⬇ 下载 Folio v1.9.1 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
 
 [发布与更新日志](https://github.com/anson55sky/Folio/releases) · [问题反馈](https://github.com/anson55sky/Folio/issues)
 
@@ -50,7 +50,7 @@ Folio 是一款面向 macOS 的本地文件管理与 AI 工作台。它以 Finde
 
 ### 安装步骤
 
-1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.9.0-macOS-universal.zip`**
+1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.9.1-macOS-universal.zip`**
 2. 解压得到 `Folio.app`，拖入 **应用程序（Applications）** 文件夹
 3. 首次启动请右键 `Folio.app` → **打开**（详见下方说明）
 4. 首次打开后按引导开启 **完全磁盘访问权限**（`系统设置 → 隐私与安全性 → 完全磁盘访问`，勾选 Folio）
@@ -70,11 +70,11 @@ Folio 由独立开发者构建，**没有使用 Apple Developer ID 做公证**�
 ### 校验下载文件
 
 ```text
-SHA-256 (Folio-1.9.0-macOS-universal.zip):
-e9e3c0541f16716e594e346453ce39c1aca0063d3cbfb87d139b07a76c73ae17
+SHA-256 (Folio-1.9.1-macOS-universal.zip):
+c036ea2bad2f4c3e9882daa3ebccb38776a6c85f96fb17730861089d27a45d43
 ```
 
-可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.9.0-macOS-universal.zip`
+可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.9.1-macOS-universal.zip`
 
 ---
 
@@ -180,15 +180,16 @@ e9e3c0541f16716e594e346453ce39c1aca0063d3cbfb87d139b07a76c73ae17
 - **完全磁盘访问权限引导**：设置页检测当前授权状态，一键跳转系统设置并说明如何重新开启
 - 重置本地设置（不会碰任何文件）
 
-### 九、自动强制更新
+### 九、自动检查更新
 
-- **启动时检查 + 每 30 分钟复查**：自动请求 GitHub 仓库的最新 Release（公开只读接口）
-- **设置 → 关于 →「检测更新」**：可随时手动检查；已是最新时提示「已是最新版本」，发现新版本时同样进入强制更新流程
+- **启动时检查 + 每 30 分钟复查**：启动约 1.6 秒后自动请求 GitHub 仓库的最新 Release（公开只读接口），之后每 30 分钟复查一次
+- **设置 → 关于 →「检测更新」**：可随时手动检查；已是最新时提示「已是最新版本」
 - 「关于」页显示 Folio 品牌 LOGO、当前版本与最低系统要求
-- 一旦作者发布了更高的版本号，应用会弹出**不可跳过的强制更新提示**（模态弹窗，旧版本无法继续操作）：
-  - 「下载并更新」→ 在浏览器打开新版安装包下载，随后旧版本自动退出
-  - 「退出 Folio」→ 直接退出应用
-- 下载并覆盖安装新的 `Folio.app` 后即可继续使用；离线或接口异常时静默跳过检查，不影响正常使用
+- 发现新版本时弹出更新提示，可选：**安装更新 / 跳过这个版本 / 稍后提醒**
+  - 「安装更新」→ 应用内下载并显示进度条、已下载 / 总量、实时速度与剩余时间；下载完成校验 SHA-256，通过后自动备份旧版本并替换，重启即可使用新版本
+  - 「跳过这个版本」→ 不再提示该版本（出现更新的版本时会重新提示）
+  - 「稍后提醒」→ 24 小时内不再提示**这一个版本**（记录版本号；之后升级到其它版本或发布更新版本时不受影响）
+- 离线或接口异常时静默跳过检查，不影响正常使用
 - 更新源固定为本仓库的 Releases，不执行任何未经验证的远程代码
 
 ### 十、本地 MCP、文档索引与扩展能力
@@ -239,7 +240,7 @@ Folio 需要读取桌面、文稿、下载、照片/视频等受保护目录，�
 <details>
 <summary><b>如何更新到新版本？</b></summary>
 
-启动 Folio 时会自动检查 GitHub 最新 Release（之后每 30 分钟复查）；也可以在 **设置 → 关于 →「检测更新」** 手动检查。发现新版本会弹出强制更新提示：点「下载并更新」→ 浏览器下载 `Folio-x.y.z-macOS-universal.zip` → 解压后把 `Folio.app` 拖入「应用程序」覆盖旧版本 → 重新打开。更新前旧版本会退出或不能继续使用；离线时检查会静默跳过。
+启动 Folio 约 1.6 秒后会自动检查 GitHub 最新 Release（之后每 30 分钟复查）；也可以在 **设置 → 关于 →「检测更新」** 手动检查。发现新版本会弹出更新提示：点「安装更新」后在应用内下载（带进度、速度与剩余时间），下载完成校验 SHA-256 并自动备份、替换旧版本，重启即可；也可以点「跳过这个版本」或「稍后提醒」（24 小时内不再提示这一个版本），或前往 [Releases](https://github.com/anson55sky/Folio/releases/latest) 手动下载 `Folio-x.y.z-macOS-universal.zip` 解压覆盖。离线时检查会静默跳过。
 </details>
 
 <details>
@@ -251,6 +252,20 @@ Folio 是闭源软件，本仓库仅用于发布版本、提供下载与介绍�
 ---
 
 ## 版本说明
+
+### v1.9.1（2026-12-31）
+
+本次更新聚焦「启动时自动检查并提示新版本」：
+
+**启动自动弹窗更新**
+- 「稍后提醒」改为只对当时提示的那一个版本生效（同时记录版本号）：之后手动升级到其它版本、或发布了更新的版本，启动时的自动检查都会正常弹出更新提示，不再被旧记录静默跳过
+- 启动时自动清理旧格式（无版本号）的「稍后提醒」残留记录，无需手动处理
+
+**更新检查行为（不变）**
+- 应用启动约 1.6 秒后自动检查 GitHub 最新 Release，之后每 30 分钟复查一次；「设置 → 关于 → 检测更新」可随时手动检查
+- 发现新版本弹出提示：安装更新 / 跳过这个版本 / 稍后提醒（24 小时内不再提示同一版本）
+- 点「安装更新」后在应用内下载并显示进度、已下载 / 总量、实时速度与剩余时间；下载完成校验 SHA-256，通过后自动备份并替换旧版本
+- 离线或接口异常时静默跳过，不影响正常使用
 
 ### v1.9.0（2026-12-31）
 
