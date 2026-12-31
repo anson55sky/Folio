@@ -6,10 +6,10 @@
 
 ![Platform](https://img.shields.io/badge/platform-macOS%2015%2B-111111?logo=apple&logoColor=white)
 ![Universal](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-2F8A5B)
-![Version](https://img.shields.io/badge/version-v1.9.1-4D6BFE)
+![Version](https://img.shields.io/badge/version-v1.9.2-4D6BFE)
 ![License](https://img.shields.io/badge/license-Closed--source%20%C2%B7%20No%20source-B32424)
 
-### [⬇ 下载 Folio v1.9.1 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
+### [⬇ 下载 Folio v1.9.2 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
 
 [发布与更新日志](https://github.com/anson55sky/Folio/releases) · [问题反馈](https://github.com/anson55sky/Folio/issues)
 
@@ -30,7 +30,7 @@ Folio 是一款面向 macOS 的本地文件管理与 AI 工作台。它以 Finde
 
 它面向日常被大量文件、项目文件夹、图片视频和 AI 对话分散注意力的人：不用在多个工具之间切换，浏览、寻找、整理、清理、总结都可以在同一个原生窗口里完成。
 
-- 原生 Swift + WKWebView 构建，启动快、安装包约 **3.8 MB**（解压后约 8 MB）
+- 原生 Swift + WKWebView 构建，启动快、安装包约 **3.9 MB**（解压后约 8 MB）
 - **Universal 通用二进制**：同时支持 Apple 芯片与 Intel Mac
 - 文件操作全部在本机完成；AI 仅使用**你自己填写的 API Key** 或本机智能
 - 没有订阅墙、没有内置付费额度、没有遥测上报
@@ -50,7 +50,7 @@ Folio 是一款面向 macOS 的本地文件管理与 AI 工作台。它以 Finde
 
 ### 安装步骤
 
-1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.9.1-macOS-universal.zip`**
+1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.9.2-macOS-universal.zip`**
 2. 解压得到 `Folio.app`，拖入 **应用程序（Applications）** 文件夹
 3. 首次启动请右键 `Folio.app` → **打开**（详见下方说明）
 4. 首次打开后按引导开启 **完全磁盘访问权限**（`系统设置 → 隐私与安全性 → 完全磁盘访问`，勾选 Folio）
@@ -70,11 +70,11 @@ Folio 由独立开发者构建，**没有使用 Apple Developer ID 做公证**�
 ### 校验下载文件
 
 ```text
-SHA-256 (Folio-1.9.1-macOS-universal.zip):
-c036ea2bad2f4c3e9882daa3ebccb38776a6c85f96fb17730861089d27a45d43
+SHA-256 (Folio-1.9.2-macOS-universal.zip):
+00a2754233f56c8f7c33641aac270ef2cac6561e378c1a6aba1fde017f3206b3
 ```
 
-可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.9.1-macOS-universal.zip`
+可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.9.2-macOS-universal.zip`
 
 ---
 
@@ -173,9 +173,13 @@ c036ea2bad2f4c3e9882daa3ebccb38776a6c85f96fb17730861089d27a45d43
 
 ### 八、外观与个性化
 
-- 浅色 / 深色 / 跟随系统主题
-- **文件夹封面**：多套内置原创封面与封面纹理（可商用），支持给单个文件夹设置封面，不写入 Finder 的隐藏文件；提供文件夹配色方案（多彩 / 黑 / 白 / 蓝）
-- 文件夹卡片长方形比例（高度 4/5）、圆角、玻璃质感前盖
+- **三套界面外观**（设置 → 外观 → 界面风格）：
+  - **云雾磨砂**：浅色柔雾玻璃
+  - **液态玻璃**：浅色清透高光
+  - **深色烟晶**：深色暗夜冰蓝玻璃
+  - 侧栏为悬浮圆角玻璃，顶部与主面板对齐；主面板 24px 圆角与留白三套统一；原有布局、动效与全部功能不变
+- 与主题（跟随系统 / 浅色 / 深色）双向联动：深色进入深色烟晶，浅色 / 跟随系统回到最近使用的浅色风格；多窗口、多标签同步
+- **玻璃文件夹材质**（图标模式）：磨砂白 / 烟熏黑 / 暮光紫 / 长虹玻璃 / 自动
 - 全局缩放记忆、每文件夹视图记忆、缩放滑杆实时生效
 - **完全磁盘访问权限引导**：设置页检测当前授权状态，一键跳转系统设置并说明如何重新开启
 - 重置本地设置（不会碰任何文件）
@@ -252,6 +256,21 @@ Folio 是闭源软件，本仓库仅用于发布版本、提供下载与介绍�
 ---
 
 ## 版本说明
+
+### v1.9.2（2026-12-31）
+
+v1.9.1 之后的体验更新，聚焦「三套可切换界面外观」与一批细节修复：
+
+**三套界面外观（设置 → 外观 → 界面风格）**
+- 新增 **云雾磨砂**（浅色柔雾玻璃）、**液态玻璃**（浅色清透高光）、**深色烟晶**（深色暗夜冰蓝玻璃）三款整体外观，可随时切换；覆盖侧栏、主面板、工具条与搜索、按钮、文件卡片、列表 / 画廊 / 访达 / 分栏 / 树状图、照片页、设置、Folio AI、菜单与弹窗；原有布局、动效与全部功能保持不变
+- 三套外观统一：侧栏为悬浮圆角玻璃（顶部与主面板对齐、底部同高、左右 8px 间隙），主面板 24px 圆角与留白一致
+- 与主题（跟随系统 / 浅色 / 深色）双向联动；多窗口、多标签同步；首次升级默认：系统浅色 → 液态玻璃，系统深色 → 深色烟晶
+
+**修复**
+- **最近搜索浮层**：改为紧贴搜索框正下方（8px 间距）、左对齐，不再偏远或被裁切
+- **蓝色主按钮悬停变白**：设置「完成」、相册整理「继续分析 / 重新整理」、新建文件夹等全部主按钮悬停保持主色底与清晰文字；同类悬停冲突（玻璃材质选项、AI 权限项、扫描筛选芯片）一并修复
+- **照片文件名看不清**：浅色模式访达（缩略图网格）下文件名与日期改为清晰深色文字并去阴影；网格 / 瀑布流叠底文字加强底部遮罩与文字阴影
+- **系统位置快速切换有延时**：点击侧栏系统位置即高亮不等待目录读取；连续快速切换只采用最后一次加载结果，避免旧目录反向覆盖
 
 ### v1.9.1（2026-12-31）
 
