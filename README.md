@@ -6,10 +6,10 @@
 
 ![Platform](https://img.shields.io/badge/platform-macOS%2015%2B-111111?logo=apple&logoColor=white)
 ![Universal](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-2F8A5B)
-![Version](https://img.shields.io/badge/version-v1.8.0-4D6BFE)
+![Version](https://img.shields.io/badge/version-v1.9.0-4D6BFE)
 ![License](https://img.shields.io/badge/license-Closed--source%20%C2%B7%20No%20source-B32424)
 
-### [⬇ 下载 Folio v1.8.0 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
+### [⬇ 下载 Folio v1.9.0 · macOS 通用版](https://github.com/anson55sky/Folio/releases/latest)
 
 [发布与更新日志](https://github.com/anson55sky/Folio/releases) · [问题反馈](https://github.com/anson55sky/Folio/issues)
 
@@ -30,7 +30,7 @@ Folio 是一款面向 macOS 的本地文件管理与 AI 工作台。它以 Finde
 
 它面向日常被大量文件、项目文件夹、图片视频和 AI 对话分散注意力的人：不用在多个工具之间切换，浏览、寻找、整理、清理、总结都可以在同一个原生窗口里完成。
 
-- 原生 Swift + WKWebView 构建，启动快、安装包约 **3.6 MB**（解压后约 8 MB）
+- 原生 Swift + WKWebView 构建，启动快、安装包约 **3.8 MB**（解压后约 8 MB）
 - **Universal 通用二进制**：同时支持 Apple 芯片与 Intel Mac
 - 文件操作全部在本机完成；AI 仅使用**你自己填写的 API Key** 或本机智能
 - 没有订阅墙、没有内置付费额度、没有遥测上报
@@ -50,7 +50,7 @@ Folio 是一款面向 macOS 的本地文件管理与 AI 工作台。它以 Finde
 
 ### 安装步骤
 
-1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.8.0-macOS-universal.zip`**
+1. 前往 [Releases](https://github.com/anson55sky/Folio/releases/latest)，下载 **`Folio-1.9.0-macOS-universal.zip`**
 2. 解压得到 `Folio.app`，拖入 **应用程序（Applications）** 文件夹
 3. 首次启动请右键 `Folio.app` → **打开**（详见下方说明）
 4. 首次打开后按引导开启 **完全磁盘访问权限**（`系统设置 → 隐私与安全性 → 完全磁盘访问`，勾选 Folio）
@@ -70,11 +70,11 @@ Folio 由独立开发者构建，**没有使用 Apple Developer ID 做公证**�
 ### 校验下载文件
 
 ```text
-SHA-256 (Folio-1.8.0-macOS-universal.zip):
-96a1f22e2208e931e05ebb88fd7c2a9e3152b15cf3fd61295462ee25eaf33f5e
+SHA-256 (Folio-1.9.0-macOS-universal.zip):
+e9e3c0541f16716e594e346453ce39c1aca0063d3cbfb87d139b07a76c73ae17
 ```
 
-可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.8.0-macOS-universal.zip`
+可在终端验证：`shasum -a 256 ~/Downloads/Folio-1.9.0-macOS-universal.zip`
 
 ---
 
@@ -251,6 +251,31 @@ Folio 是闭源软件，本仓库仅用于发布版本、提供下载与介绍�
 ---
 
 ## 版本说明
+
+### v1.9.0（2026-12-31）
+
+v1.8.0 之后的体验升级，聚焦「琉璃玻璃文件夹、桌面交互手感、相册整理流畅度与设置/弹窗一致性」：
+
+**琉璃 · 玻璃文件夹（图标模式）**
+- 图标视图的文件夹升级为实时玻璃文件夹：四款光学材质（磨砂白 / 烟熏黑 / 暮光紫 / 长虹玻璃），可在 设置 → 外观 选择材质或自动分配
+- 悬停弹起与左右轻微倾斜、590ms 光扫、卡片扇开、底部显示真实文件数量与文件夹内真实封面，由原版同款绘制引擎实时渲染
+- 图标网格左右留白，最左 / 最右列文件夹放大后完整显示，不裁切、不位移
+
+**桌面交互**
+- 框选多个文件夹：扫过时播放展开动画、点击空白播放收起动画；批量动画错峰启动并交错绘制，多文件夹同时收起依然保持流畅
+
+**放大预览与深色主题**
+- 右键「放大预览」补齐深色纸面，标题、分组与文件卡片清晰协调
+- 深色模式下输入框、分类芯片、整理面板等控件配色统一，文字清晰可读
+
+**设置与弹窗**
+- 设置面板固定尺寸（随窗口自适应），切换标签页不再跳动
+- 设置、分类浏览、照片整理、显示简介、重命名、压缩包预览、应用数据等弹窗不再点击面板外关闭，请使用面板内的完成 / 关闭 / 取消按钮
+- 对话框支持拖动与四角缩放；放大预览支持逐层进入与返回
+
+**照片**
+- 切换显示模式（网格 / 瀑布流 / 列表 / 访达）保留当前滚动位置，不再跳回顶部
+- 相册整理球体舞台运行更稳更顺：几何缓存、飞卡限流、批量落地结算，长时间分析也能保持流畅
 
 ### v1.8.0（2026-12-30）
 
